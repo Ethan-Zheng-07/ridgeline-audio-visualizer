@@ -97,8 +97,8 @@ Built around a pluggable `window.SavingLightMusicAuth` interface (all credential
 
 ---
 
-## Disclaimer & License
+## Inspiration, Disclaimer & License
 
-- **Visual Homage**: Inspired aesthetically by *Saving Light* (*Wuthering Waves* / Kuro Games). This is an independent non-commercial personal audio visualization project with no affiliation to Kuro Games. All related copyrights belong to their respective owners.
+- **Visual Inspiration**: The 3D ridgeline and engineering HUD aesthetic is inspired by the `0:03–0:17` visual sequence in the Bilibili video [*Wuthering Waves 1.0 Login Theme "Saving Light" Audio Analysis* (鸣潮1.0 登录曲「Saving Light」音频分析)](https://b23.tv/xzwx9AW), independently re-engineered here as a real-time interactive WebGL2 audio visualizer and player. This repository contains **no copyrighted game audio or video assets** (the built-in demo track is 100% procedurally synthesized in code) and is not affiliated with the video creator or Kuro Games. If the original creator has any concerns, please open an issue.
 - **Compliance**: Cloud music integrations operate strictly with the user's own legitimate account credentials and permissions. No VIP bypass, DRM circumvention, or CAPTCHA solving is included.
 - **License**: Released under the [MIT License](./LICENSE).
