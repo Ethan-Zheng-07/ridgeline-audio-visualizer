@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+:root {
+  --gold: #ebd07b;
+  --gold-dim: #c79f4a;
+  --gold-border: rgba(235, 208, 123, 0.38);
+  --obsidian: #080a0e;
+  --slate-panel: rgba(10, 14, 21, 0.72);
+  --ivory: #eef2f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #06070a;
+  color: var(--ivory);
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', 'Impact', 'Arial Narrow', sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hollow-to-solid drum impact indicator matching Saving Light HUD */
+.hud-impact-word {
+  font-family: 'Barlow Condensed', 'Arial Black', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  transition: color 60ms linear, text-shadow 80ms ease-out;
+}
+
+.hud-impact-hollow {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(176, 168, 152, 0.42);
+}
+
+.hud-impact-lit {
+  color: #ebd07b;
+  -webkit-text-stroke: 1px rgba(235, 208, 123, 0.95);
+  text-shadow: 0 0 18px rgba(235, 208, 123, 0.55);
+}
+
+/* Subtle cinema vignette that frames the 3D canvas without dimming HUD */
+.cinema-vignette {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0) 56%,
+    rgba(4, 6, 10, 0.52) 100%
+  );
+}
+
+/* Custom sleek range slider for transport seek & volume */
+input[type='range'].cad-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].cad-slider::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(238, 242, 248, 0.16);
+}
+
+input[type='range'].cad-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  background: #ebd07b;
+  box-shadow: 0 0 10px rgba(235, 208, 123, 0.85);
+  margin-top: -4px;
+  transition: transform 120ms ease;
+}
+
+input[type='range'].cad-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.25);
+}
+
+/* Custom scrollbar for drawers/modals */
+.cad-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.cad-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+.cad-scroll::-webkit-scrollbar-thumb {
+  background: rgba(235, 208, 123, 0.25);
+  border-radius: 3px;
+}
+.cad-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(235, 208, 123, 0.5);
+}
+
+.cover { position:fixed;inset:0;z-index:25;pointer-events:none;
+  background:linear-gradient(100deg,rgba(4,8,15,.65),transparent 75%),linear-gradient(0deg,#05090f55,transparent 28%);
+  padding:6vh 7vw;display:flex;flex-direction:column;justify-content:space-between;color:#f5f4ee; }
+.cover header,.cover footer,.cover-actions,.cover-actions button {display:flex;align-items:center;gap:15px}
+.cover header {font:700 12px Arial,sans-serif;letter-spacing:.31em}
+.cover header svg,.cover-kicker {color:#efd28d}
+.cover-kicker {font:500 12px monospace;letter-spacing:.2em}
+.cover h1 {font:600 clamp(43px,7.3vw,118px)/1.1 Arial,sans-serif;letter-spacing:-.065em;margin:1.6vh 0 4vh;}
+.cover-actions button {pointer-events:auto;font-size:14px;letter-spacing:.04em;font-weight:600;justify-content:center;gap:9px;padding:13px 24px;border-radius:30px;border:1px solid #fff6;background:#090e1999;cursor:pointer;transition:background .2s}
+.cover-actions .listen {background:#f6da99;border-color:transparent;color:#161718}
+.cover-actions button:hover {background:#fff;color:#111}
+.cover footer {font-size:12px;color:#e2e7eeac}
+.cover footer span {font:10px monospace;letter-spacing:.11em;color:#a5aabd}
+.hud-tl,.hud-tr,.hud-bl,.hud-br,.hud-card {scale:clamp(.55,calc(100vw / 1536px),1)}
+.hud-tl {transform-origin:left top}.hud-tr {transform-origin:right top}.hud-bl{transform-origin:left bottom}.hud-br,.hud-card {transform-origin:right bottom}
+@media(max-width:900px){.hud-tl,.hud-tr,.hud-bl,.hud-br,.hud-card{scale:.58}.hud-tl,.hud-bl{left:4vw}.hud-tr,.hud-br{right:4vw}.hud-card{right:9vw}}
+@media(max-width:530px){.cover footer span{display:none}.cover-actions button{padding:12px 18px}.hud-card{scale:.5}.hud-tl{scale:.5}}

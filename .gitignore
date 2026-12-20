@@ -1,0 +1,43 @@
+# Dependencies & Build Outputs
+node_modules/
+player/dist/
+player/ridgeline-audio-visualizer.html
+player/SavingLight.html
+player/SavingLight-v2.html
+
+# .NET / Desktop Build Artifacts
+desktop/bin/
+desktop/obj/
+desktop/publish/
+*.exe
+*.dll
+*.pdb
+*.nupkg
+
+# Local Dev & Reference Materials (Do not commit to public repo)
+baseline/
+reference/
+SavingLight-Gemini.md
+*.mp4
+*.mkv
+*.mov
+
+# Environment & Secrets
+.env
+.env.*
+*.cookie
+*.key
+*.pem
+
+# IDE & OS Junk
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+npm-debug.log*
+
